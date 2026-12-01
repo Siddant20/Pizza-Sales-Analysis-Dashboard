@@ -1,5 +1,7 @@
 import streamlit as st
-from read_clean import df
+from read_clean import read__csv_data 
+
+df= read__csv_data()
 
 # Sidebar
 def sidebar():

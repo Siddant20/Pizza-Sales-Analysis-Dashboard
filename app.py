@@ -2,7 +2,6 @@ import streamlit as st
 import pandas as pd
 import plotly.express as px
 from style import title_style, kpi_style
-from read_clean import df
 from sidebar import sidebar
 
 

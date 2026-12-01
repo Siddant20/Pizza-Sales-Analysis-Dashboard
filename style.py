@@ -16,7 +16,7 @@ def kpi_style(label, value):
             <div style="font-size: 1.0em, font-family: Arial; margin: 20px 0;">
                 {label}
             </div>
-            <div style ="font-weight: bold; font-size: 1.3em; ">
+            <div style ="font-weight: bold; font-size: 1.3em; margin-bottom: 20px;">
                 {value}
             </div>  
         </div>

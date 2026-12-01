@@ -1,6 +1,8 @@
 import pandas as pd
 import streamlit as st
+from pathlib import Path
 
+Base_DIR = Path(__file__).resolve().parent
 
 # cache -> st.cache
 @st.cache_data
@@ -31,5 +33,7 @@ def clean_data(df:pd.DataFrame) -> pd.DataFrame:
  
     return df
 
-df_raw = read_data('pizza_sales.csv')
-df = clean_data(df_raw)
+def read__csv_data():
+    df_raw = read_data(Base_DIR / "pizza_sales.csv")
+    df = clean_data(df_raw)
+    return df
